@@ -567,7 +567,7 @@ def build_executable():
     
     # 타겟 스크립트를 분리된 구조에 맞게 main.py로 변경
     target_script = os.path.join(current_dir, 'main.py')
-    icon_path = os.path.join(current_dir, 'icon', 'viewer.ico')
+    icon_path = os.path.join(current_dir, 'icon', 'app.ico')
     
     # 실행 플래그 파일(.pk)에서 뷰어 모드 여부 파악 (옛 PCAN_Viewer_JJ.pk도 읽음)
     is_viewer_mode = False

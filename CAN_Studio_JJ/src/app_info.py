@@ -2,9 +2,9 @@
 import os
 import shutil
 
-APP_NAME = 'CAN Studio JJ'
+APP_NAME = 'CAN Studio'
 APP_FILE_PREFIX = 'CAN_Studio_JJ'
-VIEWER_APP_NAME = 'CAN Studio JJ Log Viewer'
+VIEWER_APP_NAME = 'CAN Studio Log Viewer'
 VIEWER_FILE_PREFIX = 'CAN_Studio_Viewer_JJ'
 
 # Launch flags/TX packet file next to the executable. The name changed in R013;

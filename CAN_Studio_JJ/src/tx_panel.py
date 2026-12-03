@@ -1407,7 +1407,7 @@ class TxPanel(QWidget):
         lines = [
             ";$FORMATVERSION=5.1",
             f"; {file_path}",
-            "; CAN messages saved by CAN Studio JJ",
+            "; CAN messages saved by CAN Studio",
             ";", "; Columns descriptions:", "; ~~~~~~~~~~~~~~~~~~~~~",
             ";+Bus", ";|  +Message ID", ";|  |         +Reserved",
             ";|  |         |  +Cycle time in ms (0=manual)",

@@ -125,7 +125,7 @@ class UniversalCANMonitor(QMainWindow):
             self.setWindowTitle(f'{VIEWER_APP_NAME}{version_str}')
         else:
             self.setWindowTitle(f'{APP_NAME}{version_str}')
-        self.setWindowIcon(QIcon(get_resource_path(os.path.join("icon", "viewer.png"))))
+        self.setWindowIcon(QIcon(get_resource_path(os.path.join("icon", "app.ico"))))
         self.resize(600, 200) if self.viewer_only else self.resize(1280, 800)
         
         # CAN 통신 방식별 장치 모듈(src/can_devices/device_*.py). 연결 그리드보다 먼저 만들어야 합니다.

@@ -211,7 +211,7 @@ class UserPanelWindow(QWidget):
         self.dbc_signature = database_signature(main_window)
 
         self.setWindowTitle("User Panel")
-        self.setWindowIcon(QIcon(get_resource_path('icon/user_panel.svg')))
+        self.setWindowIcon(QIcon(get_resource_path('icon/user_panel_app.ico')))
         self.resize(1180, 760)
 
         self.grid_rows = 36

@@ -123,7 +123,7 @@ class DriverSetupController(QObject):
             return
         if not self._ask('Kvaser 드라이버 설치',
                          f'{issue.name}이(가) 연결되어 있지만 Kvaser 드라이버가 설치되어 있지 않습니다.\n\n'
-                         'Kvaser 드라이버 설치 프로그램을 실행할까요? 설치가 끝나면 CAN Studio JJ를 다시 시작해야 '
+                         'Kvaser 드라이버 설치 프로그램을 실행할까요? 설치가 끝나면 CAN Studio를 다시 시작해야 '
                          f'Kvaser 장치를 사용할 수 있습니다.{note}'):
             return
         self._run(bus, issue, 'Kvaser 드라이버 설치', 'Kvaser 드라이버 설치 프로그램이 끝나기를 기다리는 중입니다…',
@@ -182,7 +182,7 @@ class DriverSetupController(QObject):
             return
         main.log_bus_event(bus, f'{title} 완료: {issue.name}', 'INFO', issue.instance_id, issue=False)
         if restart:
-            self._info(title, '설치를 마쳤습니다. CAN Studio JJ를 종료한 뒤 다시 실행해 주세요.\n'
+            self._info(title, '설치를 마쳤습니다. CAN Studio를 종료한 뒤 다시 실행해 주세요.\n'
                               '(Kvaser 라이브러리는 프로그램을 다시 시작해야 인식됩니다.)')
             return
         if replug:
