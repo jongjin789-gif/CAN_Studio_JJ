@@ -12,7 +12,7 @@ def button_icon(name):
         'start': 'icon/graph_controls/start.svg',
         'stop': 'icon/graph_controls/stop.svg',
         'graph_close': 'icon/graph_controls/close_all.svg',
-        'panel': 'icon/user_panel.svg',
+        'panel': 'icon/user_panel_app.ico',
     }
     return QIcon(get_resource_path(shared.get(name, f'icon/main_controls/{name}.svg')))
 
