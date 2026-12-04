@@ -16,6 +16,21 @@ USER_PANEL_COMMUNICATION_PASSWORD = "1234"
 PROGRAM_EXPIRATION_DATE = "01354DA9" 
 
 
+def show_program_unavailable_dialog():
+    """Show a generic launch failure using the native Windows dialog when available."""
+    from src.app_info import APP_NAME
+
+    message = 'The application could not be started.'
+    if platform.system() == 'Windows':
+        try:
+            # MB_OK | MB_ICONERROR: use the system font, icon and button styling.
+            if ctypes.windll.user32.MessageBoxW(None, message, APP_NAME, 0x00000010):
+                return
+        except (AttributeError, OSError):
+            pass
+    QMessageBox.critical(None, APP_NAME, message)
+
+
 def check_program_expiration(today=None):
     """Reject expired or malformed validity settings before opening any windows."""
     try:
@@ -30,7 +45,7 @@ def check_program_expiration(today=None):
     except ValueError:
         usable = False
     if not usable:
-        QMessageBox.warning(None, 'Program Unavailable', 'This program can no longer be used.')
+        show_program_unavailable_dialog()
     return usable
 
 def get_launch_options():
